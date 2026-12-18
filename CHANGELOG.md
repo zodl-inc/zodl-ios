@@ -7,6 +7,10 @@ tooling, CI, tests, and internal refactors are deliberately not listed.
 
 ## [Unreleased]
 
+### Added
+
+- [#2140] Two more servers are available in Server Setup for a Manual choice: zero.zec.rocks and shield.fastz.cash. Automatic mode leaves them out: it does not select them and does not broadcast your transactions to them.
+
 ### Changed
 
 - [MOB-1940] A Home balance below 0.001 ZEC now shows its remaining digits in a smaller suffix after 0.000, down to a single zatoshi, instead of reading as 0.000.
