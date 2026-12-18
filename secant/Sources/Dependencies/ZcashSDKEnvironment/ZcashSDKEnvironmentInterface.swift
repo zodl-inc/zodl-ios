@@ -65,6 +65,8 @@ extension ZcashSDKEnvironment {
             }
             
             servers.append(contentsOf: mainnetServers)
+            servers.append(.hardcoded("zero.zec.rocks:443"))
+            servers.append(.hardcoded("shield.fastz.cash:443"))
         } else if network == .testnet {
             servers.append(.custom)
         }
